@@ -1,90 +1,97 @@
-
 body {
-  font-family: Arial, sans-serif;
-  background-color: #f0f8ff; 
-  max-width: 900px;
-  margin: 20px auto;
-  padding: 20px;
-  line-height: 1.6;
+  font-family: Arial;
+  background-color: #f1fbfb;
+  margin: 0;
+  padding: 0;
+
 }
 
+header {
+  background-color: #d1f7fa;
+
+}
 nav ul {
   list-style: none;
+  padding: 10px;
+  /* background-color: #d1f7fa; */
   text-align: center;
-  padding: 10px 0;
-  margin-bottom: 30px;
+  margin: 0;
 }
 
 nav ul li {
-  display: inline-block;
-  margin: 0 15px;
+  display: inline;
+  margin: 0 10px;
 }
 
 nav ul li a {
+  color: black;
   text-decoration: none;
-  color: #333;
-  font-weight: bold;
-  padding: 5px 10px;
-  border-radius: 5px;
-  transition: 0.3s;
-}
-
-nav ul li a:hover {
-  background-color: #2e8b57; 
-  color: white;
 }
 
 h1 {
-  color: #2e8b57;
   text-align: center;
-  margin-bottom: 15px;
+  color: black;
+  margin-top: 20px;
 }
 
 p {
   text-align: center;
-  margin-bottom: 25px;
   color: #333;
 }
 
 form {
-  background-color: #e6f2ff; 
-  padding: 25px 20px;
-  border-radius: 15px;
-  box-shadow: 0 4px 8px rgba(0,0,0,0.1);
-  max-width: 600px;
-  margin: auto;
+  max-width: 400px;
+  margin: 20px auto;
+  background-color: #ffffff;
+  padding: 20px;
+  border-radius: 10px;
+  box-shadow: 0 0 8px #cceff1;
 }
 
 label {
-  display: block;
-  font-weight: bold;
+  display: block;         
   margin-bottom: 5px;
-  color: #2e8b57;
+  font-weight: bold;
 }
 
-input[type="text"],
-input[type="email"],
+input,
 textarea {
+  width: 100%;             
+  padding: 8px;
+  margin-bottom: 15px;
+  border: 1px solid #bbb;
+  border-radius: 5px;
+  box-sizing: border-box;  
+  font-size: 14px;
+}
+
+input:focus,
+textarea:focus {
+  border-color: #8edfe4;
+  outline: none;
+  background-color: #f7ffff;
+}
+
+button {
   width: 100%;
   padding: 10px;
-  margin-bottom: 15px;
-  border: 1px solid #ccc;
-  border-radius: 8px;
-  box-sizing: border-box;
-  font-family: Arial, sans-serif;
-}
-
-button[type="submit"] {
-  background-color: #2e8b57; 
-  color: white;
-  padding: 12px 25px;
+  background-color: #8edfe4;
+  color: black;
   border: none;
-  border-radius: 8px;
+  border-radius: 5px;
+  font-size: 15px;
   cursor: pointer;
-  font-weight: bold;
-  transition: 0.3s;
 }
 
-button[type="submit"]:hover {
-  background-color: #4682b4; 
+button:hover {
+  background-color: #6bd0d6;
 }
+
+footer {
+  background-color: #d1f7fa;
+  color: rgb(13, 12, 12);
+  text-align: center;
+  padding: 10px;
+  margin-top: 20px;
+}
+

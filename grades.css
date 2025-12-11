@@ -1,91 +1,75 @@
-
 body {
-  font-family: Arial, sans-serif;
-  background-color: #f0f8ff;
-  max-width: 900px;
-  margin: 20px auto;
-  padding: 20px;
-  line-height: 1.6;
+  font-family: Arial;
+  background-color: #f1fbfb;
+  margin: 0;
+  padding: 0;
 }
 
 h1 {
-  color: #2e8b57; 
+  background-color: #d1f7fa;
+  color: black;
   text-align: center;
-  margin-bottom: 25px;
+  padding: 20px;
+  margin: 0;
 }
 
 nav ul {
-  list-style-type: none;
-  padding: 0;
+  list-style: none;
+  padding: 10px;
+  background-color: #d1f7fa;
   text-align: center;
-  margin-bottom: 30px;
+  margin: 0;
 }
 
 nav ul li {
-  display: inline-block;
-  margin: 0 15px;
+  display: inline;
+  margin: 0 10px;
 }
 
 nav ul li a {
+  color: black;
   text-decoration: none;
-  color: #333;
-  font-weight: bold;
-  padding: 5px 10px;
-  border-radius: 5px;
-  transition: 0.3s;
-}
-
-nav ul li a:hover {
-  background-color: #2e8b57;
-  color: white;
 }
 
 table {
-  width: 100%;
-  border-collapse: collapse;
-  margin-top: 20px;
-  background-color: #e6f2ff; 
-  border-radius: 12px;
-  overflow: hidden;
-  box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+  width: 80%;
+  margin: 30px auto;
+  border-collapse: collapse; 
+  background: white;
+  box-shadow: 0 0 10px #d1f7fa;
 }
 
 caption {
-  font-size: 20px;
+  font-size: 22px;
   font-weight: bold;
-  color: #2e8b57;
   margin-bottom: 10px;
-  caption-side: top;
-  text-align: center;
 }
 
 th {
-  background-color: #2e8b57; 
-  color: white;
-  padding: 12px;
-  text-align: left;
+  background-color: #d1f7fa;
+  padding: 10px;
+  border: 1px solid #ccc;
 }
 
 td {
   padding: 10px;
-  text-align: left;
-  border-bottom: 1px solid #ccc;
-  color: #333;
+  border: 1px solid #ccc;
+  text-align: center;
 }
-tbody tr:nth-child(even) {
-  background-color: #f0f8ff; 
 
+tbody tr:nth-child(even) {
+  background-color: #f7fcfc;
 }
 
 tbody tr:hover {
-  background-color: #d0e8d0; 
-  transition: 0.3s ease;
+  background-color: #e8f9ff;
 }
 
-tfoot td {
-  background-color: #2e8b57; 
-  color: white;
-  font-weight: bold;
+footer {
+  background-color: #d1f7fa;
+  color: rgb(13, 12, 12);
   text-align: center;
   padding: 10px;
+  margin-top: 20px;
 }
+

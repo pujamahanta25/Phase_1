@@ -1,72 +1,62 @@
-
 body {
-  font-family: Arial, sans-serif;
-  background-color: #f0f8ff; 
-  max-width: 900px;
-  margin: 20px auto;
-  padding: 20px;
-  line-height: 1.6;
+  font-family: Arial;
+  background-color: #f1fbfb;
+  margin: 0;
+  padding: 0;
 }
 
 h1 {
-  color: #2e8b57; 
+  background-color: #d1f7fa;
+  color: rgb(16, 15, 15);
   text-align: center;
-}
-
-h2 {
-  color: #4682b4;
-  border-bottom: 2px solid #ccc;
-  padding-bottom: 5px;
-  margin-top: 30px;
-}
-
-.profile-pic {
-  display: block;
-  margin: 10px auto;
-  border-radius: 50%;
-  width: 150px;
-  height: 150px;
-  border: 3px solid #2e8b57; 
+  padding: 20px;
+  margin: 0;
 }
 
 nav ul {
-  list-style-type: none;
-  padding: 0;
+  list-style: none;
+  padding: 10px;
+  background-color: #d1f7fa;
   text-align: center;
-  margin-bottom: 30px;
+  margin: 0;
 }
 
 nav ul li {
-  display: inline-block;
-  margin: 0 15px;
+  display: inline;
+  margin: 0 10px;
 }
 
 nav ul li a {
+  color: rgb(11, 11, 11);
   text-decoration: none;
-  color: #333;
-  font-weight: bold;
-  padding: 5px 10px;
-  border-radius: 5px;
 }
 
-nav ul li a:hover {
-  background-color: #2e8b57;
-  color: white;
-}
-
-ul {
-  background-color: #e6f2ff;
-  padding: 10px 20px;
-  border-radius: 8px;
-  margin-bottom: 20px;
+h2 {
+  color: goldenrod;
+  margin-left: 20px;
 }
 
 p {
-  text-align: justify;
-  margin-bottom: 10px;
+  margin: 10px 20px;
+  color: #333;
 }
 
-hr {
-  border: 1px solid #ccc;
-  margin: 20px 0;
+ul {
+  margin-left: 40px;
 }
+
+#main-content {
+  background: #f1f6f6;
+  padding: 20px;
+  margin: 20px;
+  border-radius: 8px;
+}
+
+footer {
+  background-color: #d1f7fa;
+  color: rgb(13, 12, 12);
+  text-align: center;
+  padding: 10px;
+  margin-top: 20px;
+}
+
